@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081225"><title>ZENO AI — Your intelligent workspace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#"><span class="brandmark">✳</span><span>ZENO<span class="muted"> AI</span></span></a>
+  <div class="side-label">WORKSPACE</div>
+  <button class="nav active" data-tool="chat">◉ <span>AI Chat</span></button>
+  <button class="nav" data-tool="writer">✎ <span>AI Writer</span></button>
+  <button class="nav" data-tool="image">▧ <span>Image Studio</span></button>
+  <button class="nav" data-tool="voice">◖ <span>Voice Assistant</span></button>
+  <button class="nav" data-tool="code">⌘ <span>Coding Assistant</span></button>
+  <button class="nav" data-tool="pdf">▤ <span>PDF Reader</span></button>
+  <div class="sidebar-bottom"><div class="status-dot"></div><span>Online workspace</span></div>
+</aside>
+<main class="main">
+  <header><button class="mobile-brand">✳ ZENO AI</button><span class="top-tag">PERSONAL AI WORKSPACE</span><span class="online"><i></i> ONLINE</span></header>
+  <section class="welcome" id="welcome"><div class="orb">✳</div><div class="eyebrow">WELCOME TO YOUR WORKSPACE</div><h1>Intelligence,<br><span>without limits.</span></h1><p>One workspace for ideas, creativity, code and conversation.</p>
+    <div class="quick-grid">
+      <button data-tool="chat"><b>◉</b><strong>Ask anything</strong><small>Chat with your AI assistant</small></button>
+      <button data-tool="writer"><b>✎</b><strong>Write something</strong><small>Draft, rewrite and brainstorm</small></button>
+      <button data-tool="image"><b>▧</b><strong>Create an image</strong><small>Turn prompts into visuals</small></button>
+      <button data-tool="pdf"><b>▤</b><strong>Read a PDF</strong><small>Ask questions about documents</small></button>
+    </div>
+  </section>
+  <section class="panel hidden" id="panel">
+    <div class="panel-head"><div><div class="eyebrow" id="eyebrow">AI CHAT</div><h2 id="title">Ask ZENO</h2><p id="desc">A helpful assistant for your questions.</p></div><button class="clear" id="clear">Clear</button></div>
+    <div id="chatArea" class="chat-area"></div>
+    <div id="composer" class="composer"><textarea id="prompt" rows="2" placeholder="Message ZENO..."></textarea><button id="send" class="send">↑</button></div>
+    <div id="extra" class="extra"></div>
+    <div class="hint">ZENO can make mistakes. Verify important information.</div>
+  </section>
+  <footer>© 2026 ZENO AI <span>Built for curiosity.</span></footer>
+</main>
+</div>
+<script src="/app.js"></script>
+</body></html>
